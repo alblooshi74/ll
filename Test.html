@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>مراجعة الثقافة الإسلامية</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f0eeeb;--card:#fff;--tx:#2b2926;--sub:#7a766f;--l:#e3dfd8;--pri:#d97757;--sun:#3d3a36;--sh:0 6px 18px rgba(60,50,40,.12);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1e1d1b;--card:#2a2926;--tx:#ece9e3;--sub:#a29d95;--l:#3d3b37;--sh:0 6px 18px rgba(0,0,0,.3)}}
+:root[data-theme="dark"]{--bg:#1e1d1b;--card:#2a2926;--tx:#ece9e3;--sub:#a29d95;--l:#3d3b37;--sh:0 6px 18px rgba(0,0,0,.3)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7;font-size:15px}
+#app{max-width:560px;margin:auto;padding:16px 16px 40px}
+.top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.bk{background:var(--card);border:0;box-shadow:var(--sh);width:40px;height:40px;border-radius:50%;font-size:18px;color:var(--tx);cursor:pointer}
+h1{font-size:23px;margin:0}h2{font-size:19px;margin:0}
+.sub{color:var(--sub);font-size:13.5px}
+.hero{background:linear-gradient(135deg,#d97757,#e9a27f);color:#fff;border-radius:26px;padding:18px;display:flex;align-items:center;gap:16px;box-shadow:var(--sh)}
+.ring{position:relative;width:92px;height:92px;flex:none}.ring svg{transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:20px}
+.chips{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}.chip{background:rgba(255,255,255,.25);border-radius:99px;padding:2px 12px;font-size:13px}
+.m{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:22px;padding:14px;margin:12px 0;box-shadow:var(--sh);cursor:pointer;transition:transform .15s}.m:active{transform:scale(.97)}
+.ic{width:52px;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:26px;flex:none}
+.m>div:nth-child(2){flex:1;min-width:0}.m b{display:block;font-size:16px}
+.bar{height:8px;background:var(--l);border-radius:9px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;border-radius:9px;transition:width .5s}
+.btn{display:block;width:100%;border:0;border-radius:18px;padding:14px;font:inherit;font-weight:bold;font-size:16px;color:#fff;background:var(--pri);box-shadow:var(--sh);margin:12px 0;cursor:pointer}
+.btn.sun{background:var(--sun);color:#fff}.btn.ghost{background:var(--card);color:var(--tx)}
+.it{background:var(--card);border-radius:20px;margin:10px 0;box-shadow:var(--sh);overflow:hidden}
+.it summary{list-style:none;padding:14px;font-weight:bold;cursor:pointer;display:flex;align-items:center;gap:10px}.it summary::-webkit-details-marker{display:none}
+.it summary:after{content:"＋";margin-right:auto;color:var(--sub)}.it[open] summary:after{content:"－"}
+.num{min-width:28px;height:28px;border-radius:9px;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px}
+.bd{padding:0 14px 14px}.bd p{margin:6px 0}
+.pill{color:#2b2926;display:inline-block;border-radius:99px;padding:1px 12px;margin:3px 2px;font-size:14px}
+.warn{background:#f6e4d8;color:#6b3a22;border-radius:16px;padding:12px;margin:10px 0}
+.fc{background:var(--card);border-radius:28px;padding:26px 20px;min-height:220px;box-shadow:var(--sh);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;margin:14px 0}
+.fc .q{font-size:20px;font-weight:bold}.fc .a{font-size:17px;color:var(--pri);font-weight:bold;margin-top:12px;display:none}.fc.on .a{display:block;animation:up .3s}.fc .h{color:var(--sub);font-size:13px;margin-top:14px}.fc.on .h{display:none}
+.two{display:flex;gap:10px}.two .btn{margin:0}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(.3);opacity:0}70%{transform:scale(1.2)}100%{transform:scale(1);opacity:1}}
+.big{font-size:64px;text-align:center;animation:pop .6s}.cen{text-align:center}
+td{padding:7px 4px;border-bottom:1px solid var(--l)}table{width:100%;border-collapse:collapse}
+</style></head><body><div id="app"></div>
+<script>
+var M=[
+{n:"معرفة الله والرسل",e:"🌙",c:"#d97757",bg:"#f8dfd3",items:[
+["الكتب السماوية","<p><span class='pill' style='background:#f8dfd3'>التوراة ← موسى</span><span class='pill' style='background:#f8dfd3'>الإنجيل ← عيسى</span><span class='pill' style='background:#f8dfd3'>الزبور ← داود</span><span class='pill' style='background:#f8dfd3'>الصحف ← إبراهيم وموسى</span><span class='pill' style='background:#f8dfd3'>القرآن ← محمد ﷺ</span></p>"],
+["الرسول والنبي","<p><b>الرسول:</b> من أرسله الله بشريعة جديدة.</p><p><b>النبي:</b> من يؤكد شريعة سابقة.</p>"],
+["صفات الرسل ووظائفهم","<p><b>الصفات:</b> الصدق، الأمانة، التبليغ.</p><p><b>الوظائف:</b> تبليغ رسالة الله، دعوة الناس إلى عبادته، هدايتهم وتعليمهم وإرشادهم.</p>"],
+["ثمرات معرفة الله","<p>محبة الله تعالى · تهذيب النفس واستنارة العقل · السعادة في الدنيا والآخرة.</p>"],
+["أدلة معرفة الله الثلاثة","<p><b>الفطرة:</b> الإنسان مفطور على الإحساس بوجود خالق واللجوء إليه.</p><p><b>الحدوث:</b> وجود المخلوقات يدل على وجود خالق أوجدها.</p><p><b>الإحكام والإتقان:</b> دقة النظام والتناسق في الكون تدل على عظمة الخالق وقدرته.</p>"]],
+q:[["كتاب موسى عليه السلام؟","التوراة"],["كتاب داود عليه السلام؟","الزبور"],["الصحف لمن؟","إبراهيم وموسى عليهما السلام"],["الفرق بين الرسول والنبي؟","الرسول: بشريعة جديدة. النبي: يؤكد شريعة سابقة"],["صفات الرسل؟","الصدق، الأمانة، التبليغ"],["وظائف الرسل؟","تبليغ رسالة الله، دعوة الناس إلى عبادته، هدايتهم وتعليمهم وإرشادهم"],["ثمرات معرفة الله؟","محبة الله، تهذيب النفس واستنارة العقل، السعادة في الدنيا والآخرة"],["أدلة معرفة الله الثلاثة؟","الفطرة، الحدوث، الإحكام والإتقان"]]},
+{n:"القيم والعلم والحكمة",e:"💡",c:"#8a8782",bg:"#e6e4e0",items:[
+["خصائص القيم الأربع","<p><b>الشمول والتكامل:</b> تشمل الجوانب الروحية والمعرفية والعملية وتتكامل في مجالات الحياة.</p><p><b>الثبات والاستمرارية:</b> أصول وثوابت لا تتبدل بتغير الظروف أو الأزمان.</p><p><b>الفطرية:</b> تنبثق من الفطرة الإنسانية، مثل التعاطف والتعاون والعدالة.</p><p><b>الواقعية والمرونة:</b> تتناسب مع قدرات الإنسان وتتكيف مع البيئات المختلفة.</p>"],
+["سبل تحصيل العلم","<p>التعلم · القراءة · البحث · التفكر · الملاحظة · الاستفادة من الخبراء والتجارب.</p>"],
+["نوعا الحكمة","<p><b>العلمية:</b> تقوم على المعرفة والفهم الصحيح.</p><p><b>العملية:</b> تظهر في حسن التصرف واتخاذ القرارات المناسبة.</p>"],
+["وسائل اكتساب الحكمة","<p>الاجتهاد في طلب العلم · الخبرة والتجربة · مطالعة كتب الحكمة · مجالسة الحكماء · استشارة أصحاب الحكمة · الندوات والمؤتمرات العلمية · الأنشطة الاجتماعية والتطوعية.</p>"]],
+q:[["خصائص القيم الأربع؟","الشمول والتكامل، الثبات والاستمرارية، الفطرية، الواقعية والمرونة"],["ما المقصود بثبات القيم؟","لها أصول وثوابت لا تتبدل بتغير الظروف أو الأزمان"],["سبل تحصيل العلم؟","التعلم، القراءة، البحث، التفكر، الملاحظة، الخبراء والتجارب"],["نوعا الحكمة؟","علمية (المعرفة والفهم الصحيح) وعملية (حسن التصرف واتخاذ القرار)"],["وسائل اكتساب الحكمة؟","الاجتهاد في العلم، الخبرة، كتب الحكمة، مجالسة الحكماء، استشارتهم، الندوات والمؤتمرات، الأنشطة التطوعية"]]},
+{n:"السلام والأخوة",e:"🕊️",c:"#b95c3e",bg:"#f1d5ca",items:[
+["سبل تحقيق السلام السبعة","<p>① المشاريع والمبادرات والبرامج الرسمية<br>② التوعية الفكرية والتثقيف العلمي<br>③ تعزيز معاني الأخوة الإنسانية<br>④ العفو والتسامح<br>⑤ التعايش وقبول الآخر<br>⑥ إصلاح ذات البين<br>⑦ سلامة الصدر</p>"],
+["وثيقة الأخوة الإنسانية","<p><b>ما هي؟</b> وثيقة دينية من أجل السلام العالمي والعيش المشترك.</p><p><b>أين ومتى؟</b> أبوظبي، فبراير ٢٠١٩.</p><p><b>برعاية:</b> الشيخ محمد بن زايد آل نهيان.</p><p><b>بحضور:</b> شيخ الأزهر أحمد الطيب والبابا فرنسيس.</p>"],
+["أبرز ما دعت إليه الوثيقة","<p>السلام والتعارف والأخوة والعيش المشترك · الحوار والتفاهم والتسامح · حماية دور العبادة · احترام الاختلاف وحرية الاعتقاد · الحقوق الإنسانية المشتركة وحقوق الطفل والمرأة والمسنين والضعفاء وأصحاب الهمم · نشر الأخلاق وتجنب الجدل العقيم.</p>"]],
+q:[["سبل السلام السبعة؟","المشاريع والمبادرات، التوعية الفكرية، الأخوة الإنسانية، العفو والتسامح، التعايش وقبول الآخر، إصلاح ذات البين، سلامة الصدر"],["أين ومتى وُقّعت وثيقة الأخوة الإنسانية؟","أبوظبي، فبراير ٢٠١٩"],["من حضر توقيع الوثيقة؟","شيخ الأزهر أحمد الطيب والبابا فرنسيس، برعاية الشيخ محمد بن زايد"],["اذكر ٣ مما دعت إليه الوثيقة","مثل: حماية دور العبادة، احترام الاختلاف وحرية الاعتقاد، حقوق الطفل والمرأة والمسنين وأصحاب الهمم"]]},
+{n:"المواطنة والهوية",e:"🏛️",c:"#5f5d59",bg:"#dcdad6",items:[
+["ركنا المواطنة الإيجابية","<p>الانتماء للوطن · المشاركة المثمرة.</p>"],
+["ميثاق المواطنة الرقمية (٦ بنود)","<p>① احترام الآخرين وخصوصيتهم وملكيتهم الفكرية<br>② المحافظة على السمعة الرقمية<br>③ حماية المعلومات الشخصية<br>④ نشر المعلومات الموثوقة<br>⑤ الالتزام بالسلوك الرقمي الحسن<br>⑥ الاستخدام المتوازن للتقنية</p>"],
+["الآداب المجتمعية الخمسة","<p>حسن الجوار · صلة الأرحام · حسن العلاقة بين الأصدقاء · الإحسان إلى الضعفاء · البر بالآخر.</p>"],
+["المظاهر الوطنية الأربعة","<p><b>التعلق بالوطن:</b> المحبة والاعتزاز والانتماء ومعرفة تاريخه وثقافته.</p><p><b>الوفاء لولي الأمر:</b> التزام طاعته.</p><p><b>احترام القوانين الرسمية:</b> أداء الواجبات وحفظ المكتسبات والأمن والنظام العام.</p><p><b>احترام العادات والتقاليد:</b> تقدير ما تعارف عليه الناس وعدم مخالفته.</p>"],
+["محاور السياسة الوطنية للأسرة","<div class='warn'>⚠️ هذه النقطة غير موجودة في ملف المراجعة، فلم أضف لها معلومات من عندي. خذها من شرائح الدكتور أو دفترك.</div>"]],
+q:[["ركنا المواطنة الإيجابية؟","الانتماء للوطن والمشاركة المثمرة"],["بنود ميثاق المواطنة الرقمية الستة؟","احترام الآخرين، السمعة الرقمية، حماية المعلومات الشخصية، المعلومات الموثوقة، السلوك الرقمي الحسن، الاستخدام المتوازن للتقنية"],["الآداب المجتمعية الخمسة؟","حسن الجوار، صلة الأرحام، حسن العلاقة بين الأصدقاء، الإحسان إلى الضعفاء، البر بالآخر"],["المظاهر الوطنية الأربعة؟","التعلق بالوطن، الوفاء لولي الأمر، احترام القوانين، احترام العادات والتقاليد"],["ماذا يشمل احترام القوانين الرسمية؟","أداء الواجبات وحفظ المكتسبات والأمن والنظام العام"]]},
+{n:"التحصين الفكري",e:"🛡️",c:"#e59a5b",bg:"#fbe6d2",items:[
+["التعريف والأهمية","<p><b>التعريف:</b> وقاية فكر الإنسان وعقله وفهمه من الانحراف والخروج عن منهج الاعتدال في فهم الأمور الدينية وتصوراته عن الكون والحياة.</p><p><b>الأهمية:</b> حماية الفرد والمجتمع من الانحراف الفكري، وترسيخ الاعتدال والتسامح والسلام والمواطنة الإيجابية.</p>"],
+["وسائله الخمس","<p>① الاتزان في التدين<br>② التوازن بين الدين ومتطلبات الدنيا<br>③ التحلي بالقيم والأخلاق<br>④ المواطنة الإيجابية<br>⑤ التواصل الحضاري</p>"],
+["ثمراته الثلاث","<p><b>الأسرة:</b> الاستقرار والتماسك الأسري.</p><p><b>المجتمع:</b> تقوية العلاقات الاجتماعية والالتزام بالآداب.</p><p><b>الوطن:</b> تعزيز الولاء والانتماء والاستقرار واحترام القوانين.</p>"]],
+q:[["عرّف التحصين الفكري","وقاية فكر الإنسان وعقله وفهمه من الانحراف والخروج عن منهج الاعتدال"],["أهمية التحصين الفكري؟","حماية الفرد والمجتمع من الانحراف، وترسيخ الاعتدال والتسامح والسلام والمواطنة الإيجابية"],["وسائل التحصين الفكري الخمس؟","الاتزان في التدين، التوازن بين الدين والدنيا، القيم والأخلاق، المواطنة الإيجابية، التواصل الحضاري"],["ثمرات التحصين الثلاث؟","الأسرة: الاستقرار. المجتمع: تقوية العلاقات والآداب. الوطن: الولاء والانتماء واحترام القوانين"]]}
+];
+var NUMS=[["أدلة معرفة الله","٣"],["خصائص القيم","٤"],["سبل السلام","٧"],["ركنا المواطنة","٢"],["بنود المواطنة الرقمية","٦"],["وسائل التحصين","٥"],["ثمرات التحصين","٣"],["الآداب المجتمعية","٥"],["المظاهر الوطنية","٤"]];
+var K={};try{K=JSON.parse(localStorage.getItem("ic_k")||"{}")}catch(e){}
+function save(){try{localStorage.setItem("ic_k",JSON.stringify(K))}catch(e){}}
+var A=document.getElementById("app");
+function cnt(m){return M[m].q.filter(function(_,j){return K[m+"-"+j]}).length}
+function tot(){return M.reduce(function(s,x){return s+x.q.length},0)}
+function known(){return Object.keys(K).length}
+function home(){
+ var p=Math.round(known()/tot()*100),xp=known()*10,lv=Math.floor(xp/50)+1,R=40,C=2*Math.PI*R;
+ var msg=p==0?"يلا نبدأ، أول بطاقة أسهل من ما تتوقع 🌱":p<50?"بداية حلوة، كمّل ✨":p<100?"قربت! شوي وتخلص 🔥":"خلصت كل شي، أنت جاهز 🏆";
+ var h='<h1>مراجعة الثقافة الإسلامية</h1><div class="sub" style="margin-bottom:14px">خطوة خطوة، وكل بطاقة تعرفها تقرّبك للقمة</div>';
+ h+='<div class="hero"><div class="ring"><svg width="92" height="92"><circle cx="46" cy="46" r="'+R+'" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="9"/><circle cx="46" cy="46" r="'+R+'" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-dasharray="'+C+'" stroke-dashoffset="'+C*(1-p/100)+'"/></svg><b>'+p+'%</b></div><div><b style="font-size:17px">'+msg+'</b><div class="chips"><span class="chip">⭐ '+xp+' نقطة</span><span class="chip">المستوى '+lv+'</span></div></div></div>';
+ h+='<h2 style="margin:22px 0 2px">محاور المراجعة</h2>';
+ M.forEach(function(x,i){var c=cnt(i),pc=Math.round(c/x.q.length*100);h+='<div class="m" onclick="mission('+i+')"><div class="ic" style="background:'+x.bg+'">'+x.e+'</div><div><b>'+x.n+'</b><span class="sub">'+c+' من '+x.q.length+' بطاقة'+(c==x.q.length?' ✅':'')+'</span><div class="bar"><i style="width:'+pc+'%;background:'+x.c+'"></i></div></div></div>'});
+ h+='<button class="btn sun" onclick="quiz(-1)">🎯 تحدي شامل لكل المحاور</button><button class="btn ghost" onclick="nums()">🔢 الأعداد اللي لازم تحفظها</button>';
+ if(known())h+='<button class="btn ghost" style="box-shadow:none;font-weight:normal;font-size:13px" onclick="reset(this)">↺ تصفير التقدم</button>';
+ A.innerHTML=h;scrollTo(0,0)}
+function reset(b){if(!b.dataset.s){b.dataset.s=1;b.textContent='اضغط مرة ثانية للتأكيد';return}K={};save();home()}
+function mission(i){var x=M[i];
+ var h='<div class="top"><button class="bk" onclick="home()">›</button><div class="ic" style="background:'+x.bg+';width:42px;height:42px;font-size:22px">'+x.e+'</div><h2>'+x.n+'</h2></div><div class="sub">اقرأ كل بطاقة، وبعدها ابدأ التحدي</div>';
+ x.items.forEach(function(t,j){h+='<details class="it"><summary><span class="num" style="background:'+x.c+'">'+(j+1)+'</span>'+t[0]+'</summary><div class="bd">'+t[1]+'</div></details>'});
+ h+='<button class="btn" style="background:'+x.c+'" onclick="quiz('+i+')">🚀 ابدأ تحدي هذا المحور</button>';
+ A.innerHTML=h;scrollTo(0,0)}
+function nums(){var h='<div class="top"><button class="bk" onclick="home()">›</button><h2>الأعداد المهمة</h2></div><div class="it" style="padding:8px 14px"><table>';
+ NUMS.forEach(function(r){h+='<tr><td>'+r[0]+'</td><td style="text-align:left;font-weight:bold;color:var(--pri);font-size:18px">'+r[1]+'</td></tr>'});
+ A.innerHTML=h+'</table></div>';scrollTo(0,0)}
+var Z={};
+function quiz(m,list){
+ var L=list||[];if(!list){M.forEach(function(x,i){if(m<0||m==i)x.q.forEach(function(q,j){L.push([i,j])})});
+  L.sort(function(){return Math.random()-.5})}
+ Z={m:m,L:L,i:0,ok:0,bad:[]};card()}
+function card(){
+ if(Z.i>=Z.L.length)return done();
+ var p=Z.L[Z.i],q=M[p[0]].q[p[1]],pc=Math.round(Z.i/Z.L.length*100);
+ A.innerHTML='<div class="top"><button class="bk" onclick="home()">×</button><div style="flex:1"><div class="bar" style="margin:0"><i style="width:'+pc+'%;background:var(--pri)"></i></div></div><span class="sub">'+(Z.i+1)+'/'+Z.L.length+'</span></div><div class="fc" id="fc" onclick="this.classList.add(\'on\');document.getElementById(\'r\').style.display=\'flex\'"><div class="q">'+q[0]+'</div><div class="a">'+q[1]+'</div><div class="h">فكّر بالجواب، ثم اضغط لتشوفه 👆</div></div><div class="two" id="r" style="display:none"><button class="btn ghost" onclick="rate(0)">↻ أراجعها</button><button class="btn" onclick="rate(1)">✓ عرفتها</button></div>';scrollTo(0,0)}
+function rate(ok){var p=Z.L[Z.i];if(ok){Z.ok++;K[p[0]+"-"+p[1]]=1}else{Z.bad.push(p);delete K[p[0]+"-"+p[1]]}save();Z.i++;card()}
+function done(){var n=Z.L.length,pc=Math.round(Z.ok/n*100);
+ var e=pc==100?"🏆":pc>=70?"🎉":"🌱",t=pc==100?"ممتاز، كل شي عندك!":pc>=70?"شغل رائع!":"بداية حلوة، التكرار هو السر";
+ var h='<div class="big">'+e+'</div><h2 class="cen">'+t+'</h2><p class="cen sub">عرفت '+Z.ok+' من '+n+' · ربحت '+Z.ok*10+' نقطة ⭐</p>';
+ if(Z.bad.length)h+='<button class="btn sun" onclick="quiz(Z.m,Z.bad)">↻ راجع اللي ما عرفتها ('+Z.bad.length+')</button>';
+ A.innerHTML=h+'<button class="btn" onclick="home()">الرئيسية</button>';scrollTo(0,0)}
+home();
+</script></body></html>
